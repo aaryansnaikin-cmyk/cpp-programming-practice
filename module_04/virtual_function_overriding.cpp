@@ -1,0 +1,40 @@
+#include<iostream>
+using namespace std;
+class Animal
+{
+    public:
+    virtual void sound()
+    {
+        cout<<"Animal makes sound!"<<endl;
+    }
+};
+class Dog : public Animal
+{
+    public :
+    void sound()
+    {
+        cout<<"Dog Barks!"<<endl;
+    }
+};
+class Cat : public Animal
+{
+    public :
+    void sound()
+    {
+        cout<<"Cat Meows!"<<endl;
+    }
+};
+int main()
+{
+Animal *ptr;
+Animal a;
+Dog d;
+Cat c;
+ptr=&a;
+ptr->sound();
+ptr=&d;
+ptr->sound();
+ptr=&c;
+ptr->sound();
+return 0;
+}
